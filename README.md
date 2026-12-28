@@ -28,15 +28,9 @@ I study neural machine translation for low-resource, morphologically rich and et
 
 <!-- papers:start, generated from scripts/papers.json -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/ranks-dark.svg">
-  <img src="./assets/ranks-light.svg" width="100%" alt="Papers by venue rank. A*: 0, A: 0, B: 0, C: 0, Unranked: 1, Workshop: 2, Q1: 0, Q2: 0, Q3: 0, Q4: 0. First author: 1. Co-author: 2.">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ranks-dark.svg"><img src="./assets/ranks-light.svg" width="100%" alt="Papers by venue rank. A*: 0, A: 0, B: 0, C: 0, Unranked: 1, Workshop: 2, Q1: 0, Q2: 0, Q3: 0, Q4: 0. First author: 1. Co-author: 2."></picture>
 
-<a href="https://nhantran.id.vn/#publications"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/publications-dark.svg">
-  <img src="./assets/publications-light.svg" width="100%" alt="Cross-Layer Residual Rewiring and Latent Semantic Regularization for Endangered-Language Translation: A Case Study on Amis-Mandarin, ComputEL-10 2027. Mind the Morphology: Morphology-Aware Tokenizer Adaptation under Constrained Fine-Tuning, SOICT 2026. Not All Data Augmentation Works: A Typology-Aware Study for Low-Resource Neural Machine Translation in Vietnamese Ethnic Minority Languages, LM4UC at AAAI 2026.">
-</picture></a>
+<a href="https://nhantran.id.vn/#publications"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/publications-dark.svg"><img src="./assets/publications-light.svg" width="100%" alt="Cross-Layer Residual Rewiring and Latent Semantic Regularization for Endangered-Language Translation: A Case Study on Amis-Mandarin, ComputEL-10 2027. Mind the Morphology: Morphology-Aware Tokenizer Adaptation under Constrained Fine-Tuning, SOICT 2026. Not All Data Augmentation Works: A Typology-Aware Study for Low-Resource Neural Machine Translation in Vietnamese Ethnic Minority Languages, LM4UC at AAAI 2026."></picture></a>
 
 <details>
 <summary>Links and figures for each paper</summary>
@@ -50,10 +44,7 @@ Long Song Thien Nguyen, **Nhan Tran**, Dat Truong, Tri Ho, Tho Quan<br>
   <a href="https://github.com/HeyDunaX/CLRR"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/button-code-dark.svg"><img height="34" src="./assets/button-code-light.svg" alt="Code"></picture></a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/rewiring-dark.svg">
-  <img src="./assets/rewiring-light.svg" width="100%" alt="Left: twelve encoder layers, with arcs carrying each hidden state two layers ahead. Right: chrF++ on mBART-50. Standard fine-tuning 14.05, middle-layer alignment 15.53, rewired decoder 16.19, rewired encoder 19.08.">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/rewiring-dark.svg"><img src="./assets/rewiring-light.svg" width="100%" alt="Left: twelve encoder layers, with arcs carrying each hidden state two layers ahead. Right: chrF++ on mBART-50. Standard fine-tuning 14.05, middle-layer alignment 15.53, rewired decoder 16.19, rewired encoder 19.08."></picture>
 
 <sub><b>Figure 1.</b> Passing a small copy of earlier layers forward helps Amis to Mandarin translation, with no added parameters.</sub>
 
@@ -68,10 +59,7 @@ Long Song Thien Nguyen, **Nhan Tran**, Dat Truong, Tri Ho, Tho Quan<br>
   <a href="https://github.com/HeyDunaX/MorpheL"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/button-code-dark.svg"><img height="34" src="./assets/button-code-light.svg" alt="Code"></picture></a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tokenizers-dark.svg">
-  <img src="./assets/tokenizers-light.svg" width="100%" alt="Macro-F1 gain of MorpheL over the best of BPE, Unigram and WordPiece with a frozen encoder: Swahili +3.01, Turkish +2.80, Russian +1.23, Vietnamese +0.92, Chinese +0.71, French -0.12.">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tokenizers-dark.svg"><img src="./assets/tokenizers-light.svg" width="100%" alt="Macro-F1 gain of MorpheL over the best of BPE, Unigram and WordPiece with a frozen encoder: Swahili +3.01, Turkish +2.80, Russian +1.23, Vietnamese +0.92, Chinese +0.71, French -0.12."></picture>
 
 <sub><b>Figure 2.</b> Cutting words near morpheme boundaries helps most when the encoder is frozen, as here on XNLI. With full fine-tuning, standard tokenizers catch up or pull ahead in most languages.</sub>
 
@@ -86,10 +74,7 @@ Long S. T. Nguyen, Dat T. Truong, **Nhan D. Tran**, Quynh T. N. Vo, Quy T. Nguye
   <a href="https://osf.io/fmq5k/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/button-data-and-models-dark.svg"><img height="34" src="./assets/button-data-and-models-light.svg" alt="Data and models"></picture></a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/augmentation-dark.svg">
-  <img src="./assets/augmentation-light.svg" width="100%" alt="BLEU change over training without augmentation, for nine methods. Deletion plus original gains most: +14.73 for Tày and +11.96 for Bahnar. Insert plus swap is the only method that hurts: -5.11 for Tày and -2.85 for Bahnar.">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/augmentation-dark.svg"><img src="./assets/augmentation-light.svg" width="100%" alt="BLEU change over training without augmentation, for nine methods. Deletion plus original gains most: +14.73 for Tày and +11.96 for Bahnar. Insert plus swap is the only method that hurts: -5.11 for Tày and -2.85 for Bahnar."></picture>
 
 <sub><b>Figure 3.</b> Nine ways to create extra training data, measured in BLEU. Eight help both languages. Inserting and reordering together makes translation worse.</sub>
 

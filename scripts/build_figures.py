@@ -300,8 +300,9 @@ def ranks(theme, c, papers):
 
 
 def picture(name, alt):
-    return (f'<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="./assets/{name}-dark.svg">\n'
-            f'  <img src="./assets/{name}-light.svg" width="100%" alt="{alt}">\n</picture>')
+    # one line: inside a link, GitHub moves a <source> that starts a line out of its <picture>
+    return (f'<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/{name}-dark.svg">'
+            f'<img src="./assets/{name}-light.svg" width="100%" alt="{alt}"></picture>')
 
 
 def readme(papers, rank_alt):
