@@ -19,7 +19,7 @@ I study neural machine translation for low-resource, morphologically rich and et
 <p>
   <a href="https://github.com/HeyDunaX/MorpheL"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-morphel-dark.svg"><img align="top" width="49%" src="./assets/project-morphel-light.svg" alt="MorpheL. Cutting words near morpheme boundaries helps most when a model can barely be retrained. Result: +2.80 Macro-F1 over WordPiece in Turkish. Venue: SOICT 2026, oral presentation. Cover: The Turkish word evlerimizde opening into ev, ler, imiz, de."></picture></a>
   <a href="https://github.com/HeyDunaX/CLRR"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-clrr-dark.svg"><img align="top" width="49%" src="./assets/project-clrr-light.svg" alt="CLRR + LSR. Passing earlier layers forward improves Amis to Mandarin translation. No parameters added. Result: chrF++ from 14.05 to 19.08 on mBART-50. Venue: ComputEL-10, 2027. Cover: Encoder layers with arcs skipping two layers ahead."></picture></a><br>
-  <a href="https://github.com/HeyDunaX/MorpheL"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-morphel-1-dark.svg"><img align="top" width="11.2%" src="./assets/project-morphel-1-light.svg" alt="MorpheL: Code"></picture></a><a href="https://nhantran.id.vn/proj/morphel.html"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-morphel-2-dark.svg"><img align="top" width="37.8%" src="./assets/project-morphel-2-light.svg" alt="MorpheL: Project page"></picture></a> <a href="https://github.com/HeyDunaX/CLRR"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-clrr-1-dark.svg"><img align="top" width="11.2%" src="./assets/project-clrr-1-light.svg" alt="CLRR + LSR: Code"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-clrr-2-dark.svg"><img align="top" width="37.8%" src="./assets/project-clrr-2-light.svg" alt=""></picture>
+  <a href="https://github.com/HeyDunaX/MorpheL"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-morphel-1-dark.svg"><img align="top" width="11.2%" src="./assets/project-morphel-1-light.svg" alt="MorpheL: Code"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-morphel-2-dark.svg"><img align="top" width="37.8%" src="./assets/project-morphel-2-light.svg" alt=""></picture> <a href="https://github.com/HeyDunaX/CLRR"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-clrr-1-dark.svg"><img align="top" width="11.2%" src="./assets/project-clrr-1-light.svg" alt="CLRR + LSR: Code"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-clrr-2-dark.svg"><img align="top" width="37.8%" src="./assets/project-clrr-2-light.svg" alt=""></picture>
 </p>
 
 <!-- projects:end -->
@@ -55,7 +55,6 @@ Long Song Thien Nguyen, **Nhan Tran**, Dat Truong, Tri Ho, Tho Quan<br>
 *SOICT, 2026, oral*
 
 <p>
-  <a href="https://nhantran.id.vn/proj/morphel.html"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/button-project-page-dark.svg"><img height="34" src="./assets/button-project-page-light.svg" alt="Project page"></picture></a>
   <a href="https://github.com/HeyDunaX/MorpheL"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/button-code-dark.svg"><img height="34" src="./assets/button-code-light.svg" alt="Code"></picture></a>
 </p>
 
@@ -73,12 +72,6 @@ Long S. T. Nguyen, Dat T. Truong, **Nhan D. Tran**, Quynh T. N. Vo, Quy T. Nguye
   <a href="https://openreview.net/forum?id=XziOk4BTfv"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/button-paper-dark.svg"><img height="34" src="./assets/button-paper-light.svg" alt="Paper"></picture></a>
   <a href="https://osf.io/fmq5k/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/button-data-and-models-dark.svg"><img height="34" src="./assets/button-data-and-models-light.svg" alt="Data and models"></picture></a>
 </p>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/augmentation-dark.svg"><img src="./assets/augmentation-light.svg" width="100%" alt="BLEU change over training without augmentation, for nine methods. Deletion plus original gains most: +14.73 for Tày and +11.96 for Bahnar. Insert plus swap is the only method that hurts: -5.11 for Tày and -2.85 for Bahnar."></picture>
-
-<sub><b>Figure 3.</b> Nine ways to create extra training data, measured in BLEU. Eight help both languages. Inserting and reordering together makes translation worse.</sub>
-
-<br>
 
 </details>
 

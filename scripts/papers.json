@@ -31,7 +31,6 @@
     "rank": "Unranked",
     "note": "Oral",
     "links": {
-      "Project page": "https://nhantran.id.vn/proj/morphel.html",
       "Code": "https://github.com/HeyDunaX/MorpheL"
     },
     "figure": "tokenizers",
@@ -55,9 +54,6 @@
     "links": {
       "Paper": "https://openreview.net/forum?id=XziOk4BTfv",
       "Data and models": "https://osf.io/fmq5k/"
-    },
-    "figure": "augmentation",
-    "alt": "BLEU change over training without augmentation, for nine methods. Deletion plus original gains most: +14.73 for Tày and +11.96 for Bahnar. Insert plus swap is the only method that hurts: -5.11 for Tày and -2.85 for Bahnar.",
-    "caption": "Nine ways to create extra training data, measured in BLEU. Eight help both languages. Inserting and reordering together makes translation worse."
+    }
   }
 ]

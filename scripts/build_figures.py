@@ -144,32 +144,6 @@ def tokenizers(theme, c):
     save("tokenizers", theme, 232, "Macro-F1 by tokenizer in six languages.", GAIN, body)
 
 
-# LM4UC paper, Table 3, BLEU: method, Tay-Vietnamese, Bahnar-Vietnamese
-BASE = (17.13, 10.41)
-AUGMENT = [("Deletion + original", 31.86, 22.37), ("Deletion", 28.91, 19.45), ("Theme replacement", 28.66, 20.19),
-           ("Synonym replacement", 28.20, 21.68), ("Combine", 26.84, 16.63), ("Sliding window", 26.43, 16.37),
-           ("Insert + original", 25.80, 12.18), ("Swap", 18.64, 13.74), ("Insert + swap", 12.02, 7.56)]
-
-
-def augmentation(theme, c):
-    top, step, body = 78, 24, []
-    bottom = top + (len(AUGMENT) - 1) * step
-    for (lang, base, left) in (("Tày to Vietnamese", BASE[0], 180), ("Bahnar to Vietnamese", BASE[1], 550)):
-        zero = left + 78
-        body += [text(lang, 14, left, 17, c["ink"], BOLD),
-                 text(f"{base:.2f} BLEU without augmentation", 13, left, 38, c["muted"]),
-                 f'<path d="M{zero} {top-18}V{bottom+14}" stroke="{c["muted"]}" stroke-dasharray="3 3"/>']
-        for i, row in enumerate(AUGMENT):
-            y, d = top + i * step, round(row[1 if base == BASE[0] else 2] - base, 2)
-            col, face = (c["ink"], SMALL) if d > 0 else (c["accent"], BOLD)
-            body += [gain(zero, zero + d * 12.4, y, col, 5, i),
-                     text(f"{d:+.2f}".replace("-", "\u2212"), 14, left + 330, y + 5, col, face, "end")]
-    for i, row in enumerate(AUGMENT):
-        bad = row[1] < BASE[0]
-        body.append(text(row[0], 14, 0, top + i * step + 5, c["accent"] if bad else c["ink"], BOLD if bad else SMALL))
-    save("augmentation", theme, bottom + 22, "BLEU change for nine data augmentation methods.", GAIN, body)
-
-
 ME = {"Nhan Tran", "Nhan D. Tran", "Nhan Duy Tran"}
 TITLE = Face("segoeui.ttf")
 ROW, SHOWN, COL = 92, 4, 170  # more than SHOWN papers: the list glides, one paper at a time
@@ -332,7 +306,7 @@ def readme(papers, rank_alt):
 if __name__ == "__main__":
     papers = json.loads((ROOT / "scripts/papers.json").read_text("utf-8"))
     for name, colors in THEMES.items():
-        for draw in (rewiring, tokenizers, augmentation):
+        for draw in (rewiring, tokenizers):
             draw(name, colors)
         publications(name, colors, papers)
         rank_alt = ranks(name, colors, papers)
