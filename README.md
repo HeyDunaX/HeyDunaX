@@ -1,6 +1,6 @@
 <img src="./assets/hero.svg" width="100%" alt="Nhan Tran. Low-resource machine translation. Morphology, tokenization, data augmentation, ethnic minority languages. Beside the name is a pixel logo: the eight-ray star of a Đông Sơn drum, curling into one bright core.">
 
-I study neural machine translation for low-resource, morphologically rich and ethnic minority languages. I am a second-year undergraduate at PTIT and a research collaborator with the URA Research Group at HCMUT.
+I study neural machine translation for low-resource, morphologically rich and ethnic minority languages. I am a second-year undergraduate at PTIT.
 
 <!-- profile:start -->
 <p>
